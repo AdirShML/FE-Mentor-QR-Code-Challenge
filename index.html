@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;700&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | QR code component</title>
+</head>
+<body>
+  <main class="main-wrapper">
+    <div class="qr-code-box">
+      <img src="./images/image-qr-code.png" alt="qr-code-placeholder">
+      <div class="qr-code-text">
+        <h3>Improve your front-end skills by building projects</h3>
+        <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+
+
+<style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: hsl(212, 45%, 89%);
+      font-family: 'Outfit', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+
+    .main-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
+    .qr-code-box {
+      background-color: white;
+      width: 100%;
+      max-width: 320px; 
+      padding: 16px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .qr-code-box img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .qr-code-text h3 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: hsl(218, 44%, 22%);
+      margin: 20px 0 14px;
+      line-height: 1.4;
+    }
+
+    .qr-code-text p {
+      font-size: 1rem;
+      font-weight: 200;
+      color: hsl(220, 15%, 55%);
+      line-height: 1.5;
+      margin: 0 1rem;
+    }
+
+    /* for the Desktop Resolution according to the style-guide */
+    @media (min-width: 1440px) {
+      .qr-code-box {
+        max-width: 360px;
+        padding: 24px;
+      }
+
+      .qr-code-text h3 {
+        font-size: 1.6rem;
+      }
+
+      .qr-code-text p {
+        font-size: 1.1rem;
+        margin: 0 2rem;
+      }
+    }
+  </style>
